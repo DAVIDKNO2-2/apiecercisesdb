@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise Finder</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-title">
+                <!-- Icon placeholder -->
+                <span class="icon">💪</span>
+                <h1>Exercise Finder</h1>
+            </div>
+            <p>Descubre más de 1000 ejercicios con instrucciones detalladas, animaciones y filtros avanzados</p>
+        </header>
+
+        <!-- Search and Filters -->
+        <div class="card filters-card">
+            <div class="card-header">
+                <h2><span class="icon">🔍</span> Buscar y Filtrar Ejercicios</h2>
+            </div>
+            <div class="card-content">
+                <div class="search-bar">
+                    <input type="text" id="search-term" placeholder="Buscar ejercicios por nombre, músculo objetivo o parte del cuerpo...">
+                </div>
+                <div class="filters">
+                    <div class="filter-group">
+                        <label for="body-part-select">Parte del Cuerpo</label>
+                        <select id="body-part-select">
+                            <option value="all">Todas las partes</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="equipment-select">Equipamiento</label>
+                        <select id="equipment-select">
+                            <option value="all">Todo el equipamiento</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="target-select">Músculo Objetivo</label>
+                        <select id="target-select">
+                            <option value="all">Todos los músculos</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="filter-actions">
+                    <button id="clear-filters-btn">Limpiar Filtros</button>
+                    <p id="exercise-count">0 ejercicios encontrados</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Loading Spinner -->
+        <div id="loading" class="loading-container">
+            <div class="spinner"></div>
+            <p>Cargando ejercicios...</p>
+        </div>
+
+        <!-- Exercise Grid -->
+        <main id="exercise-grid" class="exercise-grid"></main>
+
+        <!-- Pagination -->
+        <nav id="pagination" class="pagination"></nav>
+
+        <!-- No Results Message -->
+        <div id="no-results" class="no-results-container" style="display: none;">
+            <span class="icon">🤷</span>
+            <h3>No se encontraron ejercicios</h3>
+            <p>Intenta ajustar tus filtros o términos de búsqueda</p>
+        </div>
+
+    </div>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>
